@@ -81,4 +81,4 @@ NZ Permanent Resident with unrestricted right to work. Based in Napier, Hawke's 
 
 - **LinkedIn:** [Pepe Milne-Rodrigues](https://www.linkedin.com/in/pepe-milne-rodrigues/)
 - **Portfolio:** [Data Analytics Portfolio](https://pepemilne-rodrigues.netlify.app)
-- **Location:** Napier, New Zealand
+- **Location:** New Zealand
