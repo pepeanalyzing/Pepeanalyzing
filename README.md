@@ -4,7 +4,7 @@
 
 I turn messy, inconsistent data into reliable information that supports better business decisions. My background spans legal administration, public-sector operations, procurement and commercial reporting.
 
-📍 Napier, New Zealand  
+📍 New Zealand  
 🎯 Data Analyst | BI Analyst | Reporting Analyst | Data & Insights Analyst
 
 ---
