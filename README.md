@@ -1,6 +1,6 @@
 # Hi, I'm Pepe (Perpetual) Milne-Rodrigues 👋
 
-**Data Analyst | Reporting | Data Quality**
+**Data Analyst | Power BI · SQL · Excel | Turning raw data into decisions that matter**
 
 I turn messy, inconsistent data into reliable information that supports better business decisions. My background spans legal administration, public-sector operations, procurement and commercial reporting.
 
@@ -55,11 +55,14 @@ Monitored inventory, purchasing and budget information and prepared KPI-based ma
 
 ## 📊 Selected Analytics Projects
 
-- **Retail Customer Intelligence** — Customer, transaction and retail performance analysis. *Excel, Power Query, MySQL, Power BI.*
-- **Fleet Operations Analytics** — Operational data processing, ETL workflows and data quality reporting. *Python, DuckDB, dbt, Parquet.*
-- **Hoops New Zealand: Participation & Insights** — Basketball participation analysis and business intelligence reporting. *Excel, Power Query, MySQL, Power BI.*
+- **[NZ Healthcare Payroll Reconciliation](https://github.com/pepeanalyzing/nz-healthcare-payroll-reconciliation)** — Two-cycle parallel pay-run QA for 1,526 synthetic hospital staff; Run 01 found 137 defect instances, Run 02 reconciled 100%. *Python, SQL, pytest.*
+- **[Sports-Tech Analytics](https://github.com/pepeanalyzing/Sports-tech-analytics)** — Synthetic platform, match and user-activity analytics with a three-page Power BI dashboard. *Python, Pandas, Power BI, DAX.*
+- **[Power BI Project Portfolio](https://github.com/pepeanalyzing/PowerBI_Project_Portfolio)** — E-commerce sales model, DAX time intelligence and 90-day forecast. *Power BI, Power Query, Azure SQL.*
+- **[SQL Project Portfolio](https://github.com/pepeanalyzing/SQL_Project_Portfolio)** — Gaming revenue and engagement analysis with joins, aggregations and window-function ranking. *SQL.*
 
-Explore my repositories for project documentation, analytical workflows and supporting outputs.
+**Portfolio website:** [pepemilne-rodrigues.netlify.app](https://pepemilne-rodrigues.netlify.app) — includes a live interactive Power BI dashboard.
+
+NZ Permanent Resident with unrestricted right to work. Based in Napier, Hawke's Bay; open to remote/hybrid roles, shuttling to Wellington, Auckland or Christchurch 3–4 days a week.
 
 ---
 
@@ -77,5 +80,5 @@ Explore my repositories for project documentation, analytical workflows and supp
 ## 📫 Connect
 
 - **LinkedIn:** [Pepe Milne-Rodrigues](https://www.linkedin.com/in/pepe-milne-rodrigues/)
-- **Portfolio:** [Data Analytics Portfolio](https://pepeportfolio.netlify.app/)
+- **Portfolio:** [Data Analytics Portfolio](https://pepemilne-rodrigues.netlify.app)
 - **Location:** Napier, New Zealand
